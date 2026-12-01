@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "סקר מוצרי איקומרס לשוק הישראלי",
+    "date": "2026-12-01",
+    "criteria": {
+      "max_landed_cost_ils": 70,
+      "min_markup": 2.5,
+      "demand": "ביקוש קבוע כל השנה",
+      "market": "ישראל"
+    },
+    "usd_ils_rate": 3.7,
+    "agents": 19,
+    "data_quality_note": "מחירי הספקים (AliExpress/CJ/Alibaba) הם ברובם הערכות, כי האתרים היו חסומים לסוכנים. המחירים בישראל נלקחו מחנויות ישראליות אמיתיות. צריך לאמת לפני הזמנה."
+  },
+  "top3": [
+    {
+      "rank": 1,
+      "name": "כרית מתיחה לצוואר (Neck Cloud)",
+      "landed_cost_ils": [25, 40],
+      "israel_retail_ils": [129, 229],
+      "suggested_price_ils": 119,
+      "bundle": { "name": "ערכה להקלה על הצוואר + כדור עיסוי", "price_ils": 149 },
+      "gross_profit_ils": [80, 110],
+      "regulation": "ירוק",
+      "competition": "בינונית, מפוזרת",
+      "risks": ["המחירים בחו\"ל ירדו", "לקוחות יכולים לקנות ישר מ-AliExpress", "הקצף צריך להיות איכותי"],
+      "competitors": [
+        { "store": "Liberty", "price_ils": 129, "url": "https://liberty.co.il/product/כרית-צוואר-ארגונומית-להקלה-על-כאבים/" },
+        { "store": "Israface", "price_ils": 149, "url": "https://israface.co.il/p/מכשיר_אורתופדי_לצוואר_תפוס" },
+        { "store": "Fresh/Pomy", "price_ils": 229, "url": "https://pomysport.com/products/back-stretching-pillow" },
+        { "store": "Holist", "price_ils": null, "url": "https://holistlv.co.il/shop/flexible-neck-stretcher-cervical-traction-pillow/" }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "כרית מושב לעצם הזנב + כרית גב",
+      "landed_cost_ils": [40, 70],
+      "israel_retail_ils": [99, 350],
+      "suggested_price_ils": 149,
+      "bundle": { "name": "ערכת ישיבה נוחה (מושב + גב)", "price_ils": 229 },
+      "gross_profit_ils": [90, 100],
+      "regulation": "ירוק",
+      "competition": "בינונית (בעיקר בתי מרקחת)",
+      "risks": ["מוצר גדול – לדרוש אריזת ואקום", "איכות הקצף משתנה בין ספקים", "העלות קרובה לתקרה של 70 ₪"],
+      "supplier_cost_usd_bulk": [3.72, 6.5],
+      "competitors": [
+        { "store": "Zolpo", "price_ils": 99.99, "url": "https://zolpo.co.il" },
+        { "store": "Goldpharm", "price_ils": 129, "url": "https://www.goldpharm.co.il" },
+        { "store": "iCanSit", "price_ils": 249, "url": "https://icansit.co.il/product/seat-cushion/" }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "כרית ברכיים לישנים על הצד",
+      "landed_cost_ils": [35, 45],
+      "israel_retail_ils": null,
+      "suggested_price_ils": [119, 129],
+      "bundle": { "name": "ערכה לישנים על הצד + מסכת שינה תלת־ממדית", "price_ils": 149 },
+      "gross_profit_ils": [80, 90],
+      "regulation": "ירוק",
+      "competition": "נמוכה בישראל",
+      "evidence": "מקום ראשון באמזון בקטגוריה כבר כ-7 שנים, עם יותר מ-43,000 דירוגים",
+      "differentiation": ["קצף צפוף 50D ומעלה", "רצועה מתכווננת", "כיסוי מקרר"],
+      "risks": ["לא הוכח שיש לה ביקוש בישראל – לבדוק בקמפיין קטן", "קל להעתיק אותה"]
+    }
+  ],
+  "alternatives": [
+    { "name": "סד לילה לדורבן", "landed_cost_ils": [40, 60], "israel_retail_ils": [200, 600], "suggested_price_ils": [149, 169], "regulation": "צהוב", "note": "מוצר רפואי מטבעו – לבדוק מול אמ\"ר" },
+    { "name": "עטיפת חימום/קירור לצוואר", "landed_cost_ils": [25, 35], "israel_retail_ils": [134, 134], "suggested_price_ils": [89, 99], "regulation": "ירוק", "note": "לבחור מילוי חרסית או ג'ל, לא זרעים" },
+    { "name": "מגן ברך עם מייצבים", "landed_cost_ils": [35, 60], "israel_retail_ils": [244, 700], "suggested_price_ils": [129, 149], "regulation": "צהוב" },
+    { "name": "מותח גב מגנטי", "landed_cost_ils": [30, 45], "israel_retail_ils": [149, 189], "suggested_price_ils": [129, 149], "regulation": "ירוק" },
+    { "name": "משטח דיקור + כרית", "landed_cost_ils": [45, 60], "israel_retail_ils": [115, 195], "suggested_price_ils": [149, 169], "regulation": "ירוק" },
+    { "name": "חגורת חימום למחזור", "landed_cost_ils": [45, 60], "israel_retail_ils": [94, 172], "suggested_price_ils": [149, 159], "regulation": "צהוב (חשמלי)" },
+    { "name": "קופסת תרופות שבועית עם התראה", "landed_cost_ils": [30, 35], "israel_retail_ils": null, "suggested_price_ils": [89, 99], "regulation": "צהוב (סוללה)" },
+    { "name": "מברשת להסרת שיער לחיות מחמד", "landed_cost_ils": [18, 30], "israel_retail_ils": [59, 110], "suggested_price_ils": [69, 79], "regulation": "ירוק" },
+    { "name": "מסיר מוך נטען", "landed_cost_ils": [25, 35], "israel_retail_ils": [129, 129], "suggested_price_ils": [79, 89], "regulation": "צהוב (סוללה)" },
+    { "name": "מחזיק טלפון מגנטי לרכב", "landed_cost_ils": [15, 30], "israel_retail_ils": [49, 89], "suggested_price_ils": [79, 89], "regulation": "ירוק" },
+    { "name": "ארגונית לעגלת תינוק + 2 ווים", "landed_cost_ils": [30, 45], "israel_retail_ils": [100, 150], "suggested_price_ils": [99, 119], "regulation": "ירוק" }
+  ],
+  "avoid": [
+    { "name": "אקדח עיסוי מיני", "reason": "בישראל נמכר ב-31–89 ₪, אין מרווח" },
+    { "name": "מעסה צוואר חשמלי", "reason": "כל חנות דרופשיפינג בישראל מוכרת אותו" },
+    { "name": "TENS/EMS", "reason": "דורש רישום באמ\"ר (Class IIa)" },
+    { "name": "מכשירים אלקטרוניים נגד נחירות / סדי פה", "reason": "מוצר רפואי" },
+    { "name": "כרית חימום חשמלית", "reason": "דורשת אישור מכון התקנים ונמכרת רק בחורף" },
+    { "name": "כרית הריון / כרית אורתופדית גדולה", "reason": "המשלוח מעלה את העלות מעל 70 ₪" },
+    { "name": "קוצץ ירקות", "reason": "Tefal נמכר ב-79 ₪, ויש דרישות מגע מזון" }
+  ],
+  "logistics": {
+    "vat_exemption_usd": 75,
+    "vat_exemption_history": "בדצמבר 2025 הועלה ל-150$, הכנסת ביטלה. בפברואר 2026 הועלה ל-130$, הכנסת ביטלה ביוני 2026. כרגע: 75$",
+    "vat_rate": 0.18,
+    "shipping_days_china_israel": { "aliexpress_choice": [7, 15], "median_all": [9, 10], "yunexpress_median": 15, "sea_bulk": [20, 35] },
+    "payment_gateways": ["Grow (משולם)", "Tranzila", "Allpay", "Pelecard", "Cardcom", "PayPal"],
+    "must_have_payment": ["ביט", "תשלומים"],
+    "shopify_payments_in_israel": false
+  },
+  "regulation": {
+    "green": ["כריות ארגונומיות", "מדרסים לנוחות", "עיסוי לא חשמלי", "כרית מתיחה לצוואר"],
+    "yellow": ["מיישר יציבה", "מגני ברך/פרק כף יד", "מוצרים חשמליים", "רצועות לאף נגד נחירות"],
+    "red": ["TENS/EMS", "סדי פה נגד נחירות", "מכשירים אלקטרוניים נגד נחירות"],
+    "forbidden_words": ["מרפא", "מטפל ב", "משכך כאבי פרקים", "מתקן עקמת", "מונע"],
+    "safe_words": ["נוחות", "תמיכה", "ארגונומי", "מסייע לשמירה על יציבה נכונה", "תחושת רגיעה"],
+    "consumer_law": "ביטול עסקה תוך 14 יום, דמי ביטול של עד 5% או 100 ₪ (הנמוך מביניהם), החזר כספי תוך 14 יום. ללקוחות בני 65 ומעלה – עד 4 חודשים אם המכירה נעשתה בטלפון או בצ'אט",
+    "labeling": "תווית בעברית: שם המוצר, ארץ הייצור, שם היבואן, ח.פ. וכתובת"
+  },
+  "israel_demand_stats": [
+    "50% מהישראלים ישנים פחות מ-7 שעות בלילה (למ\"ס)",
+    "18% סובלים מנדודי שינה 3 לילות בשבוע או יותר",
+    "כ-60% מהמבוגרים סובלים מעודף משקל",
+    "כ-13% מהאוכלוסייה בני 65 ומעלה, צפי של 2–2.4 מיליון ב-2050",
+    "AliExpress הוא האתר הקמעונאי הנצפה ביותר בישראל (כ-13.1 מיליון ביקורים בחודש)"
+  ]
+}
